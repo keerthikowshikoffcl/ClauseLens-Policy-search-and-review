@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "step": "retrieve",
+      "matches": [
+        {
+          "coverage": 0.6667,
+          "id": "RET-01",
+          "title": "Return window",
+          "score": 0.3627,
+          "text": "You can request a return within 30 calendar days of delivery. Keep the item unused and include the original packaging."
+        },
+        {
+          "coverage": 0.6667,
+          "id": "RET-02",
+          "title": "Refund processing",
+          "score": 0.1926,
+          "text": "After inspection, refunds reach the original payment method in 5 to 7 business days. The support team can trace a missing refund using the return receipt."
+        },
+        {
+          "coverage": 0.3333,
+          "id": "RET-03",
+          "title": "Damaged deliveries",
+          "score": 0.1592,
+          "text": "Report damage within 48 hours of delivery. Attach a photo of the outer box and a photo of the damaged item."
+        }
+      ]
+    },
+    {
+      "step": "check",
+      "accepted": true
+    },
+    {
+      "step": "answer",
+      "result": {
+        "status": "answered",
+        "answer": "You can request a return within 30 calendar days of delivery. Keep the item unused and include the original packaging.",
+        "source": {
+          "coverage": 0.6667,
+          "id": "RET-01",
+          "title": "Return window",
+          "score": 0.3627,
+          "text": "You can request a return within 30 calendar days of delivery. Keep the item unused and include the original packaging."
+        },
+        "mode": "extractive"
+      }
+    }
+  ],
+  "review": {
+    "status": "review",
+    "answer": "I couldn't find one clear policy for this question. A reviewer can check it.",
+    "source": null,
+    "mode": "abstain",
+    "ticket": 2
+  }
+}

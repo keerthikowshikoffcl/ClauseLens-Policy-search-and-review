@@ -1,0 +1,195 @@
+:root {
+  --bg: #f7f6ef;
+  --panel: #fffefa;
+  --soft: #667169;
+  --line: #dbdfd5;
+  --accent: #145d4c;
+  --tint: #e5f2e9;
+  --btn: white;
+  --ink: #1a352f;
+}
+
+.grid {
+  grid-template-columns: 1.85fr 1fr;
+  align-items: start;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(36px, 4.4vw, 58px);
+  letter-spacing: -2px;
+}
+
+#count {
+  background: #e9eee7;
+  padding: 2px 7px;
+  border-radius: 6px;
+  margin-left: 5px;
+}
+
+textarea {
+  resize: vertical;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  border: 0;
+  border-radius: 0;
+  padding: 14px 0;
+  display: block;
+  margin: 6px 0 18px;
+}
+
+form label {
+  color: var(--soft);
+  font-weight: 500;
+}
+
+#samples {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+#samples button {
+  font-size: 12px;
+  padding: 7px 12px;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.answer {
+  margin-top: 18px;
+  min-height: 210px;
+}
+
+.answer #answer {
+  font-size: 20px;
+  color: var(--ink);
+  line-height: 1.55;
+  margin: 20px 0;
+  letter-spacing: -0.2px;
+}
+
+#asked:not(:empty) {
+  margin-top: 16px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+#source button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  background: var(--tint);
+  color: var(--accent);
+  border: none;
+  padding: 14px 16px;
+}
+
+.trace {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  color: var(--soft);
+  font-size: 13px;
+  margin-top: 24px;
+}
+
+.trace span::before {
+  content: '✓';
+  margin-right: 6px;
+  color: var(--accent);
+}
+
+.note {
+  font-size: 13px;
+  margin: 16px 0;
+}
+
+.panel input {
+  margin: 18px 0 10px;
+  font-size: 14px;
+}
+
+details {
+  border-bottom: 1px solid var(--line);
+  padding: 13px 0;
+}
+
+details:last-child {
+  border: none;
+}
+
+summary {
+  cursor: pointer;
+  font-size: 14px;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+}
+
+summary:after {
+  content: '+';
+  margin-left: auto;
+}
+
+details[open] summary:after {
+  content: '−';
+}
+
+summary .mono {
+  color: var(--accent);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+details p {
+  padding: 10px 0 0;
+  font-size: 14px;
+}
+
+dialog {
+  border: none;
+  border-radius: 16px;
+  max-width: min(560px, 94vw);
+  width: 100%;
+  padding: 26px;
+  color: var(--ink);
+}
+
+dialog::backdrop {
+  background: #102c2570;
+}
+
+#reviews div {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 560px) {
+  #submit {
+    width: 100%;
+  }
+
+  textarea {
+    font-size: 20px;
+  }
+
+  #queue {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  #source button {
+    flex-wrap: wrap;
+  }
+
+  #samples button {
+    padding: 6px 10px;
+  }
+}

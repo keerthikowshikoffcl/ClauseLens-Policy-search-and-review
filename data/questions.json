@@ -1,0 +1,98 @@
+[
+  [
+    "How long do I have to return an item?",
+    "RET-01"
+  ],
+  [
+    "What is the return window?",
+    "RET-01"
+  ],
+  [
+    "When will my refund reach my bank?",
+    "RET-02"
+  ],
+  [
+    "How long does a refund take?",
+    "RET-02"
+  ],
+  [
+    "My parcel arrived damaged. How do I report it?",
+    "RET-03"
+  ],
+  [
+    "How fast is standard shipping?",
+    "SHP-01"
+  ],
+  [
+    "Can I change my shipping address?",
+    "SHP-02"
+  ],
+  [
+    "Can I cancel the order?",
+    "SHP-03"
+  ],
+  [
+    "Why was I charged twice?",
+    "PAY-01"
+  ],
+  [
+    "When does my gift card expire?",
+    "PAY-02"
+  ],
+  [
+    "Where do I download my invoice?",
+    "ACC-01"
+  ],
+  [
+    "Is a student discount available?",
+    null
+  ],
+  [
+    "What is the Hyderabad weather?",
+    null
+  ],
+  [
+    "Do you have a loyalty programme?",
+    null
+  ],
+  [
+    "Can I bring my dog to the shop?",
+    null
+  ],
+  [
+    "What are the store opening hours?",
+    null
+  ],
+  [
+    "How do I exchange a gift card for money?",
+    null
+  ],
+  [
+    "Do you offer overseas shipping?",
+    null
+  ],
+  [
+    "Can I update my delivery address after packing?",
+    "SHP-02"
+  ],
+  [
+    "Is shipping free for orders over Rs 500?",
+    null
+  ],
+  [
+    "How can I get a copy of the tax invoice?",
+    "ACC-01"
+  ],
+  [
+    "Do you allow gift card transfers?",
+    null
+  ],
+  [
+    "I received a broken item. What now?",
+    "RET-03"
+  ],
+  [
+    "What is the cost of express shipping?",
+    null
+  ]
+]

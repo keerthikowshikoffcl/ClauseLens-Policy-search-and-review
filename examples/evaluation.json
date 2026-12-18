@@ -1,0 +1,150 @@
+{
+  "total": 24,
+  "correct": 24,
+  "cases": [
+    {
+      "question": "How long do I have to return an item?",
+      "expected": "RET-01",
+      "actual": "RET-01",
+      "correct": true
+    },
+    {
+      "question": "What is the return window?",
+      "expected": "RET-01",
+      "actual": "RET-01",
+      "correct": true
+    },
+    {
+      "question": "When will my refund reach my bank?",
+      "expected": "RET-02",
+      "actual": "RET-02",
+      "correct": true
+    },
+    {
+      "question": "How long does a refund take?",
+      "expected": "RET-02",
+      "actual": "RET-02",
+      "correct": true
+    },
+    {
+      "question": "My parcel arrived damaged. How do I report it?",
+      "expected": "RET-03",
+      "actual": "RET-03",
+      "correct": true
+    },
+    {
+      "question": "How fast is standard shipping?",
+      "expected": "SHP-01",
+      "actual": "SHP-01",
+      "correct": true
+    },
+    {
+      "question": "Can I change my shipping address?",
+      "expected": "SHP-02",
+      "actual": "SHP-02",
+      "correct": true
+    },
+    {
+      "question": "Can I cancel the order?",
+      "expected": "SHP-03",
+      "actual": "SHP-03",
+      "correct": true
+    },
+    {
+      "question": "Why was I charged twice?",
+      "expected": "PAY-01",
+      "actual": "PAY-01",
+      "correct": true
+    },
+    {
+      "question": "When does my gift card expire?",
+      "expected": "PAY-02",
+      "actual": "PAY-02",
+      "correct": true
+    },
+    {
+      "question": "Where do I download my invoice?",
+      "expected": "ACC-01",
+      "actual": "ACC-01",
+      "correct": true
+    },
+    {
+      "question": "Is a student discount available?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "What is the Hyderabad weather?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "Do you have a loyalty programme?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "Can I bring my dog to the shop?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "What are the store opening hours?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "How do I exchange a gift card for money?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "Do you offer overseas shipping?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "Can I update my delivery address after packing?",
+      "expected": "SHP-02",
+      "actual": "SHP-02",
+      "correct": true
+    },
+    {
+      "question": "Is shipping free for orders over Rs 500?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "How can I get a copy of the tax invoice?",
+      "expected": "ACC-01",
+      "actual": "ACC-01",
+      "correct": true
+    },
+    {
+      "question": "Do you allow gift card transfers?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    },
+    {
+      "question": "I received a broken item. What now?",
+      "expected": "RET-03",
+      "actual": "RET-03",
+      "correct": true
+    },
+    {
+      "question": "What is the cost of express shipping?",
+      "expected": null,
+      "actual": null,
+      "correct": true
+    }
+  ]
+}

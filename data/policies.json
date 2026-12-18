@@ -1,0 +1,11 @@
+[
+  {"id":"RET-01","title":"Return window","terms":"return returns return window deadline days purchase item eligible exchange","text":"You can request a return within 30 calendar days of delivery. Keep the item unused and include the original packaging."},
+  {"id":"RET-02","title":"Refund processing","terms":"refund refunds refunded payment money credited bank long time processing","text":"After inspection, refunds reach the original payment method in 5 to 7 business days. The support team can trace a missing refund using the return receipt."},
+  {"id":"RET-03","title":"Damaged deliveries","terms":"damaged item broken parcel delivery damage defective report cracked","text":"Report damage within 48 hours of delivery. Attach a photo of the outer box and a photo of the damaged item."},
+  {"id":"SHP-01","title":"Standard shipping","terms":"standard shipping delivery shipping time arrival transit days regular","text":"Standard shipping takes 3 to 5 business days after dispatch. Weekends and store holidays do not count as transit days."},
+  {"id":"SHP-02","title":"Address changes","terms":"address change update shipping address incorrect edit location","text":"You can change the delivery address before the parcel is packed. After packing, the support team must review any rerouting request."},
+  {"id":"SHP-03","title":"Order cancellation","terms":"cancel cancellation cancelling stop canceled order","text":"Cancel an order from the purchases page before packing starts. After packing, wait for delivery and use the return process."},
+  {"id":"PAY-01","title":"Duplicate charges","terms":"charged twice duplicate charge double billing transactions payment","text":"For a duplicate charge, send both transaction references to support. Never include a card number or verification code."},
+  {"id":"PAY-02","title":"Gift cards","terms":"gift card balance voucher expiry expires validity gift cards","text":"Gift cards expire 12 months after issue. Use the balance checker in your account to see the expiry date."},
+  {"id":"ACC-01","title":"Invoice copies","terms":"invoice invoices receipt download tax copy pdf","text":"Download a PDF invoice from the order details page once the parcel ships. Each shipment has its own invoice."}
+]

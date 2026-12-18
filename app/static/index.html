@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ClauseLens · Support desk</title>
+    <link rel="stylesheet" href="/static/base.css" />
+    <link rel="stylesheet" href="/static/app.css" />
+    <script defer src="/static/common.js"></script>
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="brand">
+          <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="34" height="34" fill="#175b4d" rx="10" />
+            <path
+              d="M9 10h18M9 15h11M9 20h6m11 5 3 3"
+              stroke="#f5f0d7"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <circle cx="22" cy="21" r="5" stroke="#f5f0d7" stroke-width="2" />
+          </svg>
+          ClauseLens
+          <span class="badge hide-mobile">In development</span>
+        </div>
+        <button id="queue">
+          Review queue
+          <span id="count">0</span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="eyebrow">Support workspace &nbsp; / &nbsp; Fictional store policies</div>
+        <h1>Ask the policy desk</h1>
+        <p>Look up a customer question and check the exact policy behind the answer.</p>
+      </div>
+      <p id="error" role="alert"></p>
+      <div class="grid">
+        <div>
+          <form class="panel" id="form">
+            <label for="question">Customer question</label>
+            <textarea
+              id="question"
+              required
+              minlength="4"
+              maxlength="450"
+              rows="2"
+              placeholder="Ask about returns, shipping, payments or invoices…"
+            >
+How long do I have to return an item?</textarea>
+            <div class="between">
+              <div id="samples" class="row">
+                <button type="button">Returns</button>
+                <button type="button">Refunds</button>
+                <button type="button">Off topic</button>
+              </div>
+              <button id="submit" class="primary">Find answer &nbsp; ↗</button>
+            </div>
+          </form>
+          <section class="panel answer" aria-live="polite">
+            <div class="between">
+              <h2 id="answerLabel">Answer</h2>
+              <span id="mode" class="badge">Ready</span>
+            </div>
+            <p id="asked"></p>
+            <p id="answer">Submit a question to see the wording from a matching policy.</p>
+            <div id="source"></div>
+            <div class="trace" id="trace"></div>
+          </section>
+          <p class="note">
+            Use fictional questions only. Unresolved questions are saved to the shared review queue.
+          </p>
+        </div>
+        <aside class="panel">
+          <div class="between">
+            <h2>Policy library</h2>
+            <span class="badge" id="total"></span>
+          </div>
+          <input
+            type="search"
+            id="filter"
+            aria-label="Filter policies"
+            placeholder="Filter by keyword or ID"
+          />
+          <div id="policies"></div>
+        </aside>
+      </div>
+      <footer>
+        ClauseLens &nbsp; / &nbsp; v0.3 &nbsp; / &nbsp; Check the source before using an answer.
+      </footer>
+    </main>
+    <dialog id="dialog">
+      <div class="between">
+        <h2>Open reviews</h2>
+        <button id="close">Close</button>
+      </div>
+      <p class="note">Oldest first · up to 50 open questions</p>
+      <div id="reviews"></div>
+    </dialog>
+  </body>
+</html>

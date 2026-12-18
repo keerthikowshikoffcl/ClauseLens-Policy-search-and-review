@@ -1,0 +1,3 @@
+PASS  health, authentication and production route settings
+PASS  streamed retrieve, check and answer with RET-01
+PASS  unsupported shipping question queued for review

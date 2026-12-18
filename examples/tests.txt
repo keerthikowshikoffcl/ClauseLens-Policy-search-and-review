@@ -1,0 +1,14 @@
+test_model_validation (tests.test_app.AssistantTests.test_model_validation) ... ok
+test_question_set (tests.test_app.AssistantTests.test_question_set) ... ok
+test_quote (tests.test_app.AssistantTests.test_quote) ... ok
+test_review_dedup_and_close (tests.test_app.AssistantTests.test_review_dedup_and_close) ... ok
+test_stream (tests.test_app.AssistantTests.test_stream) ... ok
+test_tie_goes_to_review (tests.test_app.AssistantTests.test_tie_goes_to_review) ... ok
+test_fail_closed (tests.test_app.BoundaryTests.test_fail_closed) ... ok
+test_health_and_frontend (tests.test_app.BoundaryTests.test_health_and_frontend) ... ok
+test_production_auth (tests.test_app.BoundaryTests.test_production_auth) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.154s
+
+OK
